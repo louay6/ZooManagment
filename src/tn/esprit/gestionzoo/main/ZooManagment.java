@@ -51,7 +51,22 @@ class ZooManagement {
 
         Zoo biggerZoo = myZoo.comparerZoo(myZoo, zoo2);
         System.out.println("tn.esprit.gestionzoo.entities.Zoo with more animals: " + biggerZoo.name);
+        Aquatic a1 = new Aquatic();
+        Dolphin d1 = new Dolphin();
+        Penguin p1 = new Penguin();
 
+        Dolphin d2 = new Dolphin("Flippy", 5, "Ocean", 25.5f);
+        Penguin p2 = new Penguin("Pingo", 3, "Antarctica", 12.3f);
+        Terrestrial t1 = new Terrestrial("Lion", 7, 4);
+
+        System.out.println(d2);
+        System.out.println(p2);
+        System.out.println(t1);
+
+        System.out.println("\n--- Swimming Test ---");
+        a1.swim();
+        d2.swim();
+        p2.swim();
         input.close();
     }
 }
